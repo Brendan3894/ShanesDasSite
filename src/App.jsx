@@ -42,7 +42,7 @@ function AppLayout() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/ShanesDasSite">
       <AppLayout />
     </BrowserRouter>
   );
